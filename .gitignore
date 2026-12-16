@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 가상환경 (uv sync로 재생성)
+.venv/
+
+# 비밀정보 — 절대 커밋 금지 (.env.example은 커밋)
+.env
+.env.*
+!.env.example
+
+# 원본 데이터 — README의 출처로 재현
+data/raw/*
+!data/raw/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+
+# 로그·DB 덤프
+*.log
+*.dump
+*.sql.gz
